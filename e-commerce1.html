@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Store - Apna Dukaan</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: beige;
+            margin: 0;
+            padding: 0;
+        }
+
+       /* Navbar Styling */
+       .navbar {
+        width: 100%;
+        background-color: #555;
+        overflow: auto;
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .navbar a {
+        float: left;
+        padding: 12px;
+        color: white;
+        text-decoration: none;
+        font-size: 17px;
+        display: flex;
+        align-items: center;
+    }
+
+    /* Add images/icons to navbar */
+    .navbar a img {
+        width: 20px; /* Adjust icon size */
+        height: 20px;
+        margin-right: 8px;
+        border-radius: 50%;
+    }
+
+    /* Specific Colors for Each Link */
+    .navbar a.active {
+        background-color: #aa0404;
+    }
+
+    .navbar a.search {
+        background-color: #04aa99;
+    }
+
+    .navbar a.electronics {
+        background-color: #ff5733;
+    }
+
+    .navbar a.deals {
+        background-color: #4caf50;
+    }
+
+    .navbar a.mobiles {
+        background-color: #2196f3;
+    }
+
+    .navbar a.groceries {
+        background-color: #ff9800;
+    }
+
+    .navbar a.rewards {
+        background-color: #9c27b0;
+    }
+
+    .navbar a.fashion {
+        background-color: #e91e63;
+    }
+
+    .navbar a.beauty {
+        background-color: #673ab7;
+    }
+
+    .navbar a.movies {
+        background-color: #607d8b;
+    }
+
+    /* Hover Effect for All Links */
+    .navbar a:hover {
+        background-color: #000;
+    }
+
+    /* Responsive Navbar for Small Screens */
+    @media screen and (max-width: 500px) {
+        .navbar a {
+            float: none;
+            display: block;
+        }
+    }
+        /* Image Grid Styling */
+        .row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin: 10px 0;
+        }
+
+        .column {
+            flex: 30%;
+            padding: 5px;
+        }
+
+        .column img {
+            width: 100%;
+            height: 300px;
+            border-radius: 8px;
+        }
+
+        /* Iframe Styling */
+        .iframe-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin: 20px 0;
+        }
+
+        .iframe-container iframe {
+            flex: 49%;
+            height: 300px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+        }
+
+        /* Table Styling */
+        .table-container {
+            margin: 20px auto;
+            padding: 10px;
+            background-color: #fff;
+            border-radius: 8px;
+            width: 90%;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            margin-bottom: 20px;
+        }
+
+        th, td {
+            padding: 12px;
+            border: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        /* Responsive Tables */
+        @media screen and (max-width: 768px) {
+            .iframe-container iframe {
+                flex: 100%;
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <div class="navbar">
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1946/1946436.png" alt="Home"> Home</a>
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1086/1086933.png" alt="Search"> Search</a>
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1043/1043727.png" alt="Electronics"> Electronics</a>
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/888/888956.png" alt="Deals"> Deals</a>
+        <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1000/1000734.png" alt="Mobiles"> Mobiles</a>
+    </div>
+
+    <!-- Divider -->
+    <hr/>
+
+    <!-- Image Grid -->
+    <div class="row">
+        <div class="column">
+            <img src="https://cdn.grabon.in/gograbon/images/web-images/uploads/1621488513434/today-electronics-offers.jpg" alt="Electronics Offer">
+        </div>
+        <div class="column">
+            <img src="https://i.ytimg.com/vi/aGwWQ_U2RRY/maxresdefault.jpg" alt="Mobiles Ad">
+        </div>
+        <div class="column">
+            <img src="https://cdn.dribbble.com/users/4843167/screenshots/14540242/dribbble-min_4x.jpg" alt="Deals Ad">
+        </div>
+    </div>
+
+    <!-- Iframe Container -->
+    <div class="iframe-container">
+        <iframe src="https://www.flipkart.com" title="Flipkart"></iframe>
+        <iframe src="https://www.ajio.com/" title="Amazon"></iframe>
+    </div>
+
+    <!-- Table Section -->
+    <div class="table-container">
+        <h2>Top Online Stores Comparison</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Store</th>
+                    <th>Category</th>
+                    <th>Popular Features</th>
+                    <th>Ratings</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Flipkart</td>
+                    <td>Electronics, Fashion, Home</td>
+                    <td>Big Billion Days, Easy Returns</td>
+                    <td>4.5/5</td>
+                </tr>
+                <tr>
+                    <td>Amazon</td>
+                    <td>Electronics, Books, Groceries</td>
+                    <td>Prime Delivery, Wide Range</td>
+                    <td>4.7/5</td>
+                </tr>
+                <tr>
+                    <td>Myntra</td>
+                    <td>Fashion, Beauty</td>
+                    <td>Exclusive Brands, Sales</td>
+                    <td>4.3/5</td>
+                </tr>
+                <tr>
+                    <td>BigBasket</td>
+                    <td>Groceries</td>
+                    <td>Fresh Stock, Scheduled Delivery</td>
+                    <td>4.6/5</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>Trending Categories</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Category</th>
+                    <th>Most Popular Store</th>
+                    <th>Top Offer</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Electronics</td>
+                    <td>Flipkart</td>
+                    <td>Up to 50% Off</td>
+                </tr>
+                <tr>
+                    <td>Fashion</td>
+                    <td>Myntra</td>
+                    <td>Buy 1 Get 1 Free</td>
+                </tr>
+                <tr>
+                    <td>Groceries</td>
+                    <td>BigBasket</td>
+                    <td>Flat 20% Off</td>
+                </tr>
+                <tr>
+                    <td>Books</td>
+                    <td>Amazon</td>
+                    <td>Up to 40% Off</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

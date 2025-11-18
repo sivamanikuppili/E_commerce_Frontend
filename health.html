@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electronics Store</title>
+    <style>
+        /* Your existing CSS styles */
+        .headerdiv {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background-color: white;
+            z-index: 1000;
+            padding: 10px 20px;
+            width: 100%;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: nowrap;
+            width: 100%;
+        }
+
+        .header > div, .header form {
+            display: flex;
+            align-items: center;
+        }
+
+        .storeName {
+            font-size: 24px;
+            font-weight: bold;
+            color: black;
+            text-align: left;
+            font-family: "Times New Roman";
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 6px, 3px 3px 6px red;
+        }
+
+        .address {
+            margin-right: 20px;
+        }
+
+        form {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        form input[type="text"] {
+            padding: 8px;
+            margin-right: 10px;
+        }
+        
+        .info-block {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        /* Body styling */
+        body {
+            background-color: #EBEDED;
+            margin-top: 50px;
+        }
+
+        /* Navigation Menu Styling */
+        ul.firstul {
+            list-style-type: none;
+            margin: 0;
+            padding-left: 7%;
+            padding-top: 1px;
+            display: flex;
+            background-color: skyblue;
+        }
+
+        ul.firstul li {
+            display: inline-block;
+            margin: 0 10px;
+            padding: 5px 1%;
+            border: 2px solid #6bc0e1;
+            border-radius: 3px;
+            transition: all 0.2s ease;
+            background-color: rgb(86, 158, 240);
+            cursor: pointer;
+        }
+
+        ul.firstul li a {
+            text-decoration: none;
+            color: black;
+            font-size: 16px;
+        }
+
+        ul.firstul li:hover {
+            background-color: #ba581b;
+            transform: scale(1.1);
+            border-color: #007bff;
+        }
+
+        .laptops img {
+            height: 270px;
+            width: 270px;
+        }
+
+        .brands {
+            overflow: hidden;
+            padding: 20px;
+        }
+
+        .brands h2 {
+            margin-bottom: 15px;
+            text-align: left;
+        }
+
+        .brand-img {
+            float: left;
+            width: 120px;
+            height: auto;
+            margin-right: 10px;
+            border-radius: 5px;
+        }
+
+        .offers img {
+            height: 270px;
+            width: 270px;
+            padding: 12px;
+        }
+
+        .cameras {
+            display: flex;
+            gap: 10px;
+        }
+
+        .cameras .img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .camera .img {
+            width: 250px;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 5px;
+            color: bisque;
+            padding: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="headerdiv">  
+        <div class="header">  
+            <div class="storeName">Health</div>  
+            <div class="address">  
+                Delivering to: <strong>Visakhapatnam, 530026</strong> <a href="#">Update location</a>  
+            </div>  
+            <!-- Form without action attribute -->
+            <form id="searchForm">  
+                <input type="text" id="search" name="query" placeholder="Search Amazon.in">  
+                <button type="submit">Search</button>  
+            </form>  
+            <div class="info-block">  
+                <div>  
+                    <select>  
+                        <option value="en">EN</option>  
+                        <option value="hi">HI</option>  
+                    </select>  
+                </div>  
+                <div>Hello, sign in <a href="#">Account & Lists</a></div>  
+                <div><a href="#">Returns & Orders</a></div>  
+                <div><a href="#">Cart (0)</a></div>  
+            </div>  
+        </div>  
+    </div>  
+
+    <div class="nav-menu">  
+        <ul class="firstul">  
+            <li><a href="#All">All</a></li>  
+            <li><a href="today.html">Today's deal</a></li>  
+            <li><a href="Mobiles.html">Mobiles</a></li>  
+            <li><a href="fashion.html">Fashion</a></li>  
+            <li><a href="electronics.html">Electronics</a></li>  
+            <li><a href="casestudy.html">Home</a></li>  
+            <li><a href="health.html">Health</a></li>  
+        </ul>  
+    </div> 
+    <div class="nav-menu">  
+        <ul class="firstul">  
+            <li><a href="#All">Mobile & Accessories</a></li>  
+            <li><a href="today.html">Laptop & Accessories</a></li>  
+            <li><a href="Mobiles.html">TV & Home Entertainment</a></li>  
+            <li><a href="fashion.html">Audio</a></li>  
+            <li><a href="electronics.html">Computer Pheripherals</a></li>  
+            <li><a href="#home">Cameras</a></li>  
+            <li><a href="health.html">Smart Technology</a></li>    
+        </ul>  
+    </div> 
+    <br/>
+    <div class="laptops">
+        <h2>Pre-order now & get up to ₹15,000 extra off</h2>
+        <img class="img" src="https://m.media-amazon.com/images/G/31/img15/ELP/Revamp/1-ELP_BAU_Bigbet._CB548774597_.png" alt="laptops">
+        <img class="img" src="https://m.media-amazon.com/images/G/31/img15/ELP/bbs/2-ELP_BAU_Bigbet._CB547410242_.png" alt="laptops">
+        <img class="img" src="https://m.media-amazon.com/images/G/31/img15/ELP/bbs/3-ELP_BAU_Bigbet._CB547410242_.png" alt="laptops">
+        <img class="img" src="https://m.media-amazon.com/images/G/31/img15/ELP/bbs/4-ELP_BAU_Bigbet._CB547410242_.png" alt="laptops">
+        <img class="img" src="https://m.media-amazon.com/images/G/31/img15/ELP/Revamp/5-ELP_BAU_Bigbet._CB548774597_.png" alt="laptops">
+    </div>
+
+    <div class="brands">
+        <h2>Explore top brands</h2>
+        <img class="brand-img" src="https://m.media-amazon.com/images/G/31/img23/BAU-Nov/Laptops_ELP/Collapsable_Halo_HP._SS300_QL85_FMpng_.png" alt="brands">
+        <img class="brand-img" src="https://m.media-amazon.com/images/G/31/img23/BAU-Nov/Laptops_ELP/Collapsable_Halo_Asus._SS300_QL85_FMpng_.png" alt="brands">
+        <img class="brand-img" src="https://m.media-amazon.com/images/G/31/img23/BAU-Nov/Laptops_ELP/Collapsable_Halo_Samsung._SS300_QL85_FMpng_.png" alt="brands">
+        <img class="brand-img" src="https://m.media-amazon.com/images/G/31/img23/BAU-Nov/Laptops_ELP/Collapsable_Halo_Dell._SS300_QL85_FMpng_.png" alt="brands">
+        <img class="brand-img" src="https://m.media-amazon.com/images/G/31/img23/BAU-Nov/Laptops_ELP/Collapsable_Halo_Apple._SS300_QL85_FMpng_.png" alt="brands">
+        <img class="brand-img" src="https://m.media-amazon.com/images/G/31/img23/BAU-Nov/Laptops_ELP/Collapsable_Halo_Lenovo._SS300_QL85_FMpng_.png" alt="brands">
+        <img class="brand-img" src="https://m.media-amazon.com/images/G/31/img23/BAU-Nov/Laptops_ELP/Collapsable_Halo_Tecno._SS300_QL85_FMpng_.png" alt="brands">
+        <img class="brand-img" src="https://m.media-amazon.com/images/G/31/img23/BAU-Nov/Laptops_ELP/Collapsable_Halo_Acer._SS300_QL85_FMpng_.png" alt="brands">
+        <img class="brand-img" src="https://m.media-amazon.com/images/G/31/img23/BAU-Nov/Laptops_ELP/Collapsable_Halo_MSI._SS300_QL85_FMpng_.png" alt="brands">
+    </div>
+
+    <h2>Up to 70% off | Bestselling Headphones</h2>
+    <div class="offers">
+        <img class="img" src="https://m.media-amazon.com/images/G/31/img24/BAUheadphone/7_name.png" alt="headphones">
+        <img class="img" src="https://m.media-amazon.com/images/G/31/img24/BAUheadphone/5_TWS.png" alt="headphones">
+        <img class="img" src="https://m.media-amazon.com/images/G/31/img24/BAUheadphone/2_TWS.png" alt="headphones">
+        <img class="img" src="https://m.media-amazon.com/images/G/31/img24/BAUheadphone/11_TWS.png" alt="headphones">
+        <img class="img" src="https://m.media-amazon.com/images/G/31/img24/BAUheadphone/3_TWS.png" alt="headphones">
+    </div>
+
+    <h2>Top Deals on Camera brands</h2>
+    <div class="cameras">
+        <img class="img" src="https://m.media-amazon.com/images/G/31/img24/newlaunches/978x900_boAt_crystal_coming_soon._SS900_QL85_.jpg" alt="cameras">
+        <img class="img" src="https://m.media-amazon.com/images/G/31/img24/newlaunches/978x900_shop_now_updated._SS900_QL85_.jpg" alt="cameras">
+        <img class="img" src="https://m.media-amazon.com/images/G/31/img24/newlaunches/978x900_CLP_home_audio._CB548989857_.gif" alt="cameras">
+        <img class="img" src="https://m.media-amazon.com/images/G/31/img24hp/headphones/Jan_2025/978-X-900-CATEGORY-AUDIO-JAN2205._CB551888013_.gif" alt="cameras">
+        <img class="img" src="https://m.media-amazon.com/images/G/31/img24/boat/beats_978x900._SS900_QL85_.jpg" alt="cameras">
+        <img class="img" src="https://m.media-amazon.com/images/G/31/img24/newlaunches/978X900_bolut_live._SS900_QL85_.jpg" alt="cameras">
+    </div>
+
+    <h2>40% off | cameras</h2>
+    <div class="camera">
+        <img class="img" src="https://th.bing.com/th/id/OIP.wQOReObzS8RN8iQa32SKLwHaE7?w=246&h=180&c=7&r=0&o=5&dpr=1.3&pid=1.7" alt="camera">
+        <img class="img" src="https://th.bing.com/th/id/OIP.b0FMHtnyT6trLmiYzqGThAHaEK?w=267&h=180&c=7&r=0&o=5&dpr=1.3&pid=1.7" alt="camera">
+        <img class="img" src="https://th.bing.com/th/id/OIP.ojUJY4EuBLaJqBEk5FHgTQHaHa?w=201&h=201&c=7&r=0&o=5&dpr=1.3&pid=1.7" alt="camera">
+        <img class="img" src="https://th.bing.com/th/id/OIP.rSO8u-zlPeEBmpuIXM_DHwAAAA?w=166&h=180&c=7&r=0&o=5&dpr=1.3&pid=1.7" alt="camera">
+    </div>
+</body>
+</html>
