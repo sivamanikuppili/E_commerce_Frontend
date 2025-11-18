@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        /* Header styling */
+        .headerdiv {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background-color: white;
+            z-index: 1000;
+            padding: 10px 20px;
+            width: 100%;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: nowrap;
+            width: 100%;
+        }
+
+        .header > div, .header form {
+            display: flex;
+            align-items: center;
+        }
+
+        .storeName {
+            font-size: 28px;
+            font-weight: bold;
+            color: black;
+            text-align: left;
+            font-family: "Times New Roman";
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 6px, 3px 3px 6px red;
+        }
+
+        .address {
+            margin-right: 20px;
+        }
+
+        form {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        form input[type="text"] {
+            padding: 8px;
+            margin-right: 10px;
+        }
+
+        .info-block {
+            display: flex;
+            gap: 18px;
+            align-items: center;
+        }
+
+        /* Body styling */
+        body {
+            background-color: #EBEDED;
+            margin-top: 50px;
+        }
+
+        /* Navigation Menu Styling */
+        ul.firstul {
+            list-style-type: none;
+            margin: 0;
+            padding-left: 20%;
+            padding-top: 1px;
+            display: flex;
+            background-color: skyblue;
+        }
+
+        ul.firstul li {
+            display: inline-block;
+            margin: 0 15px;
+            padding: 5px 1%;
+            border: 2px solid #6bc0e1;
+            border-radius: 3px;
+            transition: all 0.1888s ease;
+            background-color: rgb(86, 158, 240);
+            cursor: pointer;
+        }
+
+        ul.firstul li a {
+            text-decoration: none;
+            color: black;
+            font-size: 16px;
+        }
+
+        ul.firstul li:hover {
+            background-color: #ba581b;
+            transform: scale(1.1);
+            border-color: #007bff;
+        }
+
+        /* Image container styling */
+        .image-container {
+            display: flex;
+            overflow-x: auto;
+            gap: 50px;
+            padding: 10px;
+        }
+
+        .image-container img {
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .ad-slider-container {
+            width: 100%;
+            max-width: 100%;
+            margin: 20px auto;
+            overflow: hidden;
+            border: 2px solid #ccc;
+            border-radius: 8px;
+        }
+        
+        .ad-slider {
+            display: flex;
+            width: 100%;
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .ad-slider img {
+            width: 200%;
+            height: 500px;
+            object-fit: cover;
+        }
+    </style>
+    <title>Document</title>
+</head>
+<body>
+    <div class="headerdiv">
+        <div class="header">
+            <div class="storeName">Fashion</div>
+            <div class="address">
+                Delivering to: <strong>Visakhapatnam, 530026</strong> <a href="#">Update location</a>
+            </div>
+            <form action="/search" method="get">
+                <input type="text" id="search" name="query" placeholder="Search Amazon.in">
+                <button type="submit">Search</button>
+            </form>
+            <div class="info-block">
+                <div>
+                    <select>
+                        <option value="en">EN</option>
+                        <option value="hi">HI</option>
+                    </select>
+                </div>
+                <div>Hello, sign in <a href="#">Account & Lists</a></div>
+                <div><a href="#">Returns & Orders</a></div>
+                <div><a href="#">Cart (0)</a></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="nav-menu">  
+        <ul class="firstul">  
+            <li><a href="#All">All</a></li>  
+            <li><a href="today.html">Today's deal</a></li>  
+            <li><a href="Mobiles.html">Mobiles</a></li>  
+            <li><a href="fashion.html">Fashion</a></li>  
+            <li><a href="electronics.html">Electronics</a></li>  
+            <li><a href="casestudy.html">Home</a></li>  
+            <li><a href="health.html">Health</a></li>  
+        </ul>  
+    </div> 
+    <br/>
+    <div class="nav-menu">
+        <ul class="firstul">
+            <li><a href="#All">Men</a></li>
+            <li><a href="today.html">Women</a></li>
+            <li><a href="Mobiles.html">Kids</a></li>
+            <li><a href="fashion.html">Footwear</a></li>
+            <li><a href="electronics.html">Accessories</a></li>
+            <li><a href="#home">Beauty</a></li>
+            <li><a href="health.html">Next Gen</a></li>
+            <li><a href="health.html">Premium Edit</a></li>
+            <li><a href="health.html">Stores</a></li>
+        </ul>
+    </div>
+
+    <br/>
+
+    <hr/>
+
+    <h2>Fashion</h2>
+    <div class="image-container">
+        <img src="https://m.media-amazon.com/images/G/31/img24/Fashion/AF/BAU/Halos/mens._SS300_QL85_FMpng_.png" alt="Men's Fashion">
+        <img src="https://m.media-amazon.com/images/G/31/img24/Fashion/AF/BAU/Halos/womens._SS300_QL85_FMpng_.png" alt="Women's Fashion">
+        <img src="https://m.media-amazon.com/images/G/31/img24/Fashion/AF/BAU/Halos/kids._SS300_QL85_FMpng_.png" alt="Kids' Fashion">
+        <img src="https://m.media-amazon.com/images/G/31/img24/Fashion/AF/BAU/Halos/footwear._SS300_QL85_FMpng_.png" alt="Footwear">
+        <img src="https://m.media-amazon.com/images/G/31/img24/Fashion/AF/BAU/Halos/luggage__bags._SS300_QL85_FMpng_.png" alt="Luggage & Bags">
+        <img src="https://m.media-amazon.com/images/G/31/img24/Fashion/AF/BAU/Halos/jewellery._SS300_QL85_FMpng_.png" alt="Watches">
+        <img src="https://m.media-amazon.com/images/G/31/img24/Fashion/AF/BAU/Halos/watches._SS300_QL85_FMpng_.png" alt="Jewellery">
+    </div>
+    <div>
+        <img onload="window.uet && uet.call && uet('af');" alt="No hero v en-IN" src="https://m.media-amazon.com/images/G/31/img24/Fashion/AF/3.0/FDFO/category/Rnp_PC._CB568620391_.gif" class="a-dynamic-image sl-sobe-dynamic-image" data-a-dynamic-image="{}">
+    </div>
+
+    <h2 class="h22">Brands of The Week</h2>
+    <div class="image-container">
+        <img src="https://m.media-amazon.com/images/G/31/img24/Fashion/AF/March2025/Wk1/BOTWPC/Womens_clothing_390x550._CB549229703_.jpg">
+        <img src="https://m.media-amazon.com/images/G/31/img24/Fashion/botw/AF/15th/pc/Footwear_N-Prime_Red_Chief._CB547776465_.png" alt="brand">
+        <img src="https://m.media-amazon.com/images/G/31/img24/Fashion/AF/March2025/Wk1/BOTWPC/Mens_clothing_390x550._CB549229703_.jpg" alt="brand">
+        <img src="https://m.media-amazon.com/images/G/31/img24/Fashion/AF/March2025/Wk1/BOTWPC/Watches_390x550._CB549229703_.jpg" alt="brand">
+        <img src="https://m.media-amazon.com/images/G/31/img24/Fashion/AF/March2025/Wk1/BOTWPC/Luggage_390x550._CB549229703_.jpg" alt="brand">
+        <img src="https://m.media-amazon.com/images/G/31/img24/Fashion/AF/March2025/Wk1/BOTWPC/Luggage_390x550._CB549229703_.jpg" alt="brand">
+        <img src="https://m.media-amazon.com/images/G/31/img24/Fashion/AF/March2025/Wk1/BOTWPC/Jewellery_390x550._CB549229703_.jpg" alt="brand">
+        <img src="https://m.media-amazon.com/images/G/31/img24/Fashion/AF/March2025/Wk1/BOTWPC/Handbags_390x550._CB549229703_.jpg" alt="brand">
+        <img src="https://m.media-amazon.com/images/G/31/img24/Fashion/AF/March2025/Wk1/BOTWPC/Handbags_390x550._CB549229703_.jpg" alt="brand">
+        <img src="https://m.media-amazon.com/images/G/31/img2020/img21/kids/2025/GW/SVM/Pantaloons_Kids_390x550_new._CB547554191_.png" alt="brand">
+    </div>
+    <h2>Featured Ads</h2>
+    <div class="ad-slider-container">
+        <div class="ad-slider" id="adSlider">
+            <img src="https://m.media-amazon.com/images/G/31/img24/Fashion/AF/BAU/Winterflip/Unrec/tophero/PC/Deals_on_1_lakh_styles._CB542298117_.jpg" alt="ad">
+            <img src="https://m.media-amazon.com/images/G/31/img24/Fashion/AF/BAU/Winterflip/Unrec/tophero/PC/Coupons._CB542298117_.jpg" alt="ad">
+            <img src="https://m.media-amazon.com/images/G/31/img24/Fashion/AF/BAU/Winterflip/Unrec/tophero/PC/Clearance_Store._CB542298117_.jpg" alt="ad">
+        </div>
+    </div>
+
+    <!-- Original image included (keeping it safe) -->
+    
+
+    <!-- JavaScript to scroll through the ads -->
+    <script>
+        let currentIndex = 0;
+        const adSlider = document.getElementById('adSlider');
+        const totalSlides = document.querySelectorAll('.ad-slider img').length;
+
+        function showNextAd() {
+            currentIndex = (currentIndex + 1) % totalSlides;
+            adSlider.style.transform = `translateX(-${currentIndex * 100}%)`;
+        }
+
+        setInterval(showNextAd, 3000); // Change ad every 3 seconds
+    </script>
+
+    </body>
+    </html>

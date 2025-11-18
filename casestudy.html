@@ -1,0 +1,321 @@
+
+<!DOCTYPE html>  
+<html lang="en">  
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>Online Store</title>  
+    <style>
+        /* Header styling */
+        .headerdiv {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background-color: white;
+            z-index: 1000;
+            padding: 10px 20px;
+            width: 100%;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: nowrap;
+            width: 100%;
+        }
+
+        .header > div, .header form {
+            display: flex;
+            align-items: center;
+        }
+
+        .storeName {
+            font-size: 24px;
+            font-weight: bold;
+            color: black;
+            text-align: left;
+            font-family: "Times New Roman";
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 6px, 3px 3px 6px red;
+        }
+
+        .address {
+            margin-right: 20px;
+        }
+
+        form {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        form input[type="text"] {
+            padding: 8px;
+            margin-right: 10px;
+        }
+        
+        .info-block {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        /* Body styling */
+        body {
+            background-color: #EBEDED;
+            margin-top: 50px;
+        }
+
+        /* Navigation Menu Styling */
+       /* Navigation Menu Styling */
+ul.firstul {
+    list-style-type: none;
+    margin: 0;
+    padding-left: 20%;
+    padding-top: 1px;
+    display: flex;
+    background-color: skyblue;
+}
+
+ul.firstul li {
+    display: inline-block;
+    margin: 0 10px;
+    padding: 5px 1%;
+    border: 2px solid #6bc0e1; /* Add border around each list item */
+    border-radius: 3px; /* Optional: Rounded corners */
+    transition: all 0.2s ease; /* Smooth transition for hover effect */
+    background-color: rgb(86, 158, 240); /* Background color of list items */
+    cursor: pointer; /* Change the cursor to indicate it's clickable */
+}
+
+ul.firstul li a {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+}
+
+ul.firstul li:hover {
+    background-color: #ba581b; /* Changes background on hover */
+    transform: scale(1.1); /* Enlarges the list item */
+    border-color: #007bff; /* Changes border color on hover */
+}
+
+
+        /* Image sections */
+        .homeimage,
+        .sportimage {
+            background-color: white;
+            display: flex;
+            flex-wrap: nowrap;
+            justify-content: space-evenly;
+            gap: 10px;
+            margin-top: 20px;
+            padding: 10px 0;
+            overflow-x: auto;
+        }
+
+        /* Heading styling */
+        .h2,
+        .h22 {
+            width: 100%;
+            margin-bottom: 10px;
+            text-align: left;
+        }
+
+        /* Image styling */
+        .img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .container {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            width: 100%;
+            padding: 10px;
+            flex-wrap: wrap;
+        }
+
+        .container>div {
+            flex: 1;
+            min-width: 23%;
+            background-color: white;
+            padding: 10px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .mobiles,
+        .Electronics,
+        .Fitness,
+        .Fashion {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            padding: 10px;
+        }
+
+        .img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .container {
+                flex-wrap: wrap;
+            }
+
+            .container>div {
+                min-width: 48%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container>div {
+                min-width: 100%;
+            }
+        }
+    </style> 
+</head>  
+<body>  
+    <div class="headerdiv">  
+        <div class="header">  
+            <div class="storeName">At Online</div>  
+            <div class="address">  
+                Delivering to: <strong>Visakhapatnam, 530026</strong> <a href="#">Update location</a>  
+            </div>  
+            <form action="/search" method="get">  
+                <input type="text" id="search" name="query" placeholder="Search Amazon.in">  
+                <button type="submit">Search</button>  
+            </form>  
+            <div class="info-block">  
+                <div>  
+                    <select>  
+                        <option value="en">EN</option>  
+                        <option value="hi">HI</option>  
+                    </select>  
+                </div>  
+                <div>Hello, sign in <a href="#">Account & Lists</a></div>  
+                <div><a href="#">Returns & Orders</a></div>  
+                <div><a href="#">Cart (0)</a></div>  
+            </div>  
+        </div>  
+    </div>  
+
+    <div class="nav-menu">  
+        <ul class="firstul">  
+            <li><a href="#All">All</a></li>  
+            <li><a href="today.html">Today's deal</a></li>  
+            <li><a href="Mobiles.html">Mobiles</a></li>  
+            <li><a href="fashion.html">Fashion</a></li>  
+            <li><a href="electronics.html">Electronics</a></li>  
+            <li><a href="casestudy.html">Home</a></li>  
+            <li><a href="health.html">Health</a></li>  
+        </ul>  
+    </div>  
+
+    <hr/>  
+    <h2>Min. 50% off | Unique home finds | At Online Brands & more</h2>  
+    <div class="homeimage">  
+        <img class="img" src="https://m.media-amazon.com/images/I/61vihvwHdBL.AC_SY200.jpg" alt="glass ball">  
+        <img class="img" src="https://m.media-amazon.com/images/I/71DAtqHZoyL.AC_SY200.jpg" alt="glass ball">  
+        <img class="img" src="https://m.media-amazon.com/images/I/61sEyMFJ1qL.AC_SY200.jpg" alt="glass ball">  
+        <img class="img" src="https://m.media-amazon.com/images/I/61V0Xjjm9yL.AC_SY200.jpg" alt="glass ball">  
+        <img class="img" src="https://m.media-amazon.com/images/I/71bqZaf1MaL.AC_SY200.jpg" alt="image">  
+        <img class="img" src="https://m.media-amazon.com/images/I/71Il+hAxVWL.AC_SY200.jpg" alt="image">  
+        <img class="img" src="https://m.media-amazon.com/images/I/41+fVkwL6vL.SX342_SY445.jpg" alt="image">  
+    </div>  
+
+    <h2 class="h22">Best Sellers in Sports, Fitness & Outdoors</h2>  
+    <div class="sportimage">  
+        <img class="img" src="https://m.media-amazon.com/images/I/710SxepIfiL.AC_SY170.jpg" alt="glass ball">  
+        <img class="img" src="https://m.media-amazon.com/images/I/61Av1lptLkL.AC_SY170.jpg" alt="glass ball">  
+        <img class="img" src="https://m.media-amazon.com/images/I/61RpRYFb2wL.AC_SY170.jpg" alt="glass ball">  
+        <img class="img" src="https://m.media-amazon.com/images/I/61xr-fzqcxL.AC_SY170.jpg" alt="glass ball">  
+        <img class="img" src="https://m.media-amazon.com/images/I/41p61dmx4LL.AC_UF480,480_SR480,480.jpg" alt="image">  
+        <img class="img" src="https://m.media-amazon.com/images/I/41VYFXBB6ML.AC_UF480,480_SR480,480.jpg" alt="image">  
+        <img class="img" src="https://m.media-amazon.com/images/I/41Ifog3NyDL.AC_UF480,480_SR480,480.jpg" alt="image">  
+    </div>  
+
+    <div class="container">
+        <!-- Mobiles Section -->
+        <div>
+            <h2>Min. 40% off | Mobiles</h2>
+            <div class="mobiles">
+                <img class="img"
+                    src="https://images-eu.ssl-images-amazon.com/images/G/31/img23/Wireless/nbshagun/clp/tiles/19june/N65_580x800_4.png"
+                    alt="mobile">
+                <img class="img"
+                    src="https://images-eu.ssl-images-amazon.com/images/G/31/img23/Wireless/nbshagun/CLP/tiles/29July/NARZO_70_Pro_5G_1_580x800_8.png"
+                    alt="mobile">
+                <img class="img" src="https://m.media-amazon.com/images/I/71ZeuCAbcSL.SL1200.jpg" alt="mobile">
+                <img class="img"
+                    src="https://images-eu.ssl-images-amazon.com/images/G/31/img23/Wireless/Samsung/PrimeDay23/BrandStore/Rv1/new_2_580x800_9.jpg"
+                    alt="mobile">
+            </div>
+        </div>
+
+        <!-- Electronics Section -->
+        <div>
+            <h2>Min. 60% off | Electronics</h2>
+            <div class="Electronics">
+                <img class="img" src="https://m.media-amazon.com/images/I/51tyXXueq1L.SL1500.jpg">
+                <img class="img"
+                    src="https://www.takemetechnically.com/wp-content/uploads/2023/11/noise-aura-buds-launched-in-india-655dbc2004657.webp"
+                    alt="Electronics">
+                <img class="img" src="https://th.bing.com/th/id/OIP.JEP5juJMJ4zbLzE7gEsAVwHaHa?rs=1&pid=ImgDetMain"
+                    alt="Electronics">
+                <img class="img" src="https://www.gizmochina.com/wp-content/uploads/2019/08/Soundpeats-Truepods.jpg"
+                    alt="Electronics">
+            </div>
+        </div>
+
+        <!-- Fitness section -->
+        <div>
+            <h2>Min. 60% off | Fitness</h2>
+            <div class="Fitness">
+                <img class="img"
+                    src="https://m.media-amazon.com/images/G/31/img22/Sports/September/Jupiter/Teaser1/Launches/Updated/6_Jupiter-launches.SS600_QL85.jpg"
+                    alt="Fitness">
+                <img class="img"
+                    src="https://th.bing.com/th/id/R.94ca16d3bc5e52812ffa9a427e4d5f8e?rik=6KBiYzhaWW1GTg&riu=http%3a%2f%2freach2fitness.com%2fcdn%2fshop%2farticles%2fWhatsApp_Image_2020-05-14_at_8.38.43_PM_2.jpeg%3fv%3d1589469997&ehk=hK3Lu%2fmWVjMesn3Yz05K%2bRf5JzOh9xeqetxKMX1l6oE%3d&risl=&pid=ImgRaw&r=0"
+                    alt="Fitness">
+                <img class="img" src="https://th.bing.com/th/id/OIP.ywmAvKOEpmia1ekw7HHwNAAAAA?rs=1&pid=ImgDetMain"
+                    alt="Fitness">
+                <img class="img" src="https://m.media-amazon.com/images/I/818-SuFOoYL.AC_SL1500.jpg" alt="Fitness">
+            </div>
+        </div>
+
+        <!-- Fashion Section -->
+        <div>
+            <h2>Min. 60% off | Fashion</h2>
+            <div class="Fashion">
+                <img class="img"
+                    src="https://images-na.ssl-images-amazon.com/images/G/01/AMAZON_FASHION/2017/EDITORIAL/SPRING_1/FHP/2-3/NAV/FHP_NAV_SPRING1_A_2.V535850560.jpg"
+                    alt="Fashion">
+                <img class="img"
+                    src="https://images-na.ssl-images-amazon.com/images/G/01/AMAZON_FASHION/2021/SITE_FLIPS/SPR_1/L1_M/desktop/4COL_SPR21_Classic.CB659254747.jpg"
+                    alt="Fashion">
+                <img class="img"
+                    src="https://m.media-amazon.com/images/G/31/img2020/fashion/WA_2022/SS_22/TRENDS/MENS/Solid-Bright-Polos.SY1060_QL85.jpg"
+                    alt="Fashion">
+                <img class="img" src="https://images-na.ssl-images-amazon.com/images/I/71dBglMSxdS.AC_UL1500.jpg"
+                    alt="Fashion">
+            </div>
+        </div>
+    </div>
+</body>  
+</html>
